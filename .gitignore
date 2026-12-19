@@ -22,3 +22,9 @@ Thumbs.db
 social_assets/
 social_posts/
 
+# 本地環境與隱私設定
+.env
+venv/
+*.log
+
+
